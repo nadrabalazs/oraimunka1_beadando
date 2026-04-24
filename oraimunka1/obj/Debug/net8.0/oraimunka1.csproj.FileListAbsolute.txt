@@ -1,0 +1,14 @@
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\bin\Debug\net8.0\oraimunka1.exe
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\bin\Debug\net8.0\oraimunka1.deps.json
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\bin\Debug\net8.0\oraimunka1.runtimeconfig.json
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\bin\Debug\net8.0\oraimunka1.dll
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\bin\Debug\net8.0\oraimunka1.pdb
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\oraimunka1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\oraimunka1.AssemblyInfoInputs.cache
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\oraimunka1.AssemblyInfo.cs
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\oraimunka1.csproj.CoreCompileInputs.cache
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\oraimunka1.dll
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\refint\oraimunka1.dll
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\oraimunka1.pdb
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\oraimunka1.genruntimeconfig.cache
+C:\Users\nadra.balazs\Documents\Nádra Balázs\oraimunka1\oraimunka1\obj\Debug\net8.0\ref\oraimunka1.dll
